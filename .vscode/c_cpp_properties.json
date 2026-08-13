@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:/Qt/Qt5.14.2/5.14.2/mingw73_32/include/**",
+                "D:/ruckig-master/ruckiglib/include",
+                "C:/Program Files/CoppeliaRobotics/CoppeliaSimEdu/programming/remoteApi"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "compilerPath": "C:\\Qt\\Qt5.14.2\\Tools\\mingw730_32\\bin\\gcc.exe",
+            "cStandard": "c11",
+            "cppStandard": "gnu++14"
+        }
+    ],
+    "version": 4
+}
